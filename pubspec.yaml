@@ -1,0 +1,15 @@
+name: seongdong_kdea
+description: 한국장애인기업협회 성동구지회 웹 홈페이지
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - public/
